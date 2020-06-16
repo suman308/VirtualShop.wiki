@@ -9,7 +9,7 @@ Welcome to the Ecommerce wiki!
 |  ``email``         |    string        |   not null, indexed             |         
 |``password_digest`` |    string        |   not null, indexed, unique     |      
 |``session_token``   |    string        |   not null                      |
-|``mailing_address   |    string        |   not null                      |
+|``mailing_address`` |    string        |   not null                      |
 |``phone_num``       |    number        |                                 |
 |``cart_id``         |    number        |                                 |
 |``order_id``        |    number        |                                 |
@@ -23,7 +23,7 @@ Welcome to the Ecommerce wiki!
 |  ``detail``        |    string        |   not null, indexed             |         
 |  ``price``         |    float         |   not null, indexed, unique     |      
 |  ``cart_id``       |    string        |                                 |
-|  ``order_id        |    string        |                                 |
+|  ``order_id``      |    string        |                                 |
 
 **# comment**
 
