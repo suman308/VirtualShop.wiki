@@ -23,7 +23,8 @@ Welcome to the Ecommerce wiki!
 |  ``detail``        |    string        |   not null, indexed             |         
 |  ``price``         |    float         |   not null, indexed, unique     |      
 |  ``cart_id``       |    string        |                                 |
-|  ``order_id``      |    string        |                                 |
+|  ``order_id``      |    string        |
+|`` image_url``      |    string        |  not null                               |
 
 **# comment**
 
@@ -32,7 +33,8 @@ Welcome to the Ecommerce wiki!
 |  ``id``            |    string        |   not null, primary key         |         
 |  ``body``          |    text          |   not null, indexed, unique     |                   
 |  ``user_id``       |    string        |   not null                      |         
-|  ``product_id``    |    float         |   not null                      |      
+|  ``product_id``    |    float         |   not null                      |     
+ 
 
 **# rating**
 
