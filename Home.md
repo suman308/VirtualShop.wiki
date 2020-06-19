@@ -17,10 +17,15 @@ Welcome to the Ecommerce wiki!
 
 
 has many: likes 
+
 has many: comments
-has many: ratings,
+
+has many: ratings
+
 has one: cart 
+
 has one: order_list
+
 has one: store
 
 **# product**
@@ -38,8 +43,11 @@ has one: store
 |  ``category``      |    string        |  not null                       |
 
 belongs_to: cart
+
 belongs_to: order_list
-belongs_to: store, 
+
+belongs_to: store 
+
 has_one: category or has_many:category
 
 
@@ -52,7 +60,8 @@ has_one: category or has_many:category
 |  ``body``          |    text          |   not null, indexed, unique     |                   
 |  ``user_id``       |    string        |   not null                      |         
 |  ``product_id``    |    float         |   not null                      |     
-belong_to product, 
+belong_to product
+
 belons_to user
 
 **# rating**
@@ -64,6 +73,7 @@ belons_to user
 |  ``user_id``       |    string        |   not null                      |         
 |  ``store_id``    |    string        |   not null                      |     
 belongs_to:user 
+
 belongs_to: store
 
 **# Oder list**
@@ -74,8 +84,9 @@ belongs_to: store
 |  ``user_id``       |    string        |   not null                      |  
 |  ``product_id``    |    string        |                                 |
        
-belongs_to: user, 
-has_many: product,
+belongs_to: user
+
+has_many: product
 
 **# cart list**
 
@@ -85,7 +96,8 @@ has_many: product,
 |  ``user_id``       |    string        |   not null                      |
 |  ``product_id``    |    string        |                                 |
  
-belongs_to: user, 
+belongs_to: user
+
 has_many: products
 
 **# category **
@@ -96,7 +108,7 @@ has_many: products
 |  ``category``      |    string        |   not null                      |   
 |  ``product_id``    |    string        |    not null                     |
                
-  has_many : products
+  has_many: products
 
  
  
