@@ -1,4 +1,4 @@
-## ### USERS:: 
+#USERS:: 
 
 ## ### ## /users/userId               # component displaying the information about the user 
 
