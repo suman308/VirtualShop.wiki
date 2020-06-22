@@ -16,13 +16,13 @@
 * ``/login``    ---session (login)form 
 * ``/signup``   ---signup form component
 
-**products **
+**products**
 * ``/products/index``  ---render productIndex componet that display all the products
 * ``/products/show``   ---render the productIndexItem that display details of a product
 
-**cart **
-* ``/user_id/:cartId``     ----render the cardIndex component that display the details  of a cart 
-*``/user_id/cart/new       ----render the 
+**cart**
+* ``/user_id/:cartId``      ----render the cardIndex component that display the details  of a cart 
+* ``/user_id/cart/new``       ----render the 
 
 **order**
 * ``/user_id/order``      -----render the component that display order list of the user 
