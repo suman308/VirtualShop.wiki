@@ -7,7 +7,7 @@
 
 * GET /users/:user_id    #takes to the user's profile
 
-*POST /users            #make new user account 
+* POST /users            #make new user account 
 
 **Session**
 
