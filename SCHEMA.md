@@ -16,6 +16,8 @@
 |``store_id``        |    number        |                                 |
 
 
+
+
 **# product**
 
 | **column name**    |  data type       |    details                      |         
@@ -34,6 +36,8 @@
 
 
 
+
+
 **# comment**
 
 | **column name**    |  data type       |    details                      |         
@@ -43,6 +47,8 @@
 | ``user_id``        |    string        |   not null                      |         
 | ``commentable_id`` |    string        |   not null                      |  
 | ``commentable_type`|    string        |   not null                      |      
+
+
 
 
 
@@ -58,6 +64,8 @@
 
 
 
+
+
 **# Oder list**
 
 | **column name**    |  data type       |    details                      |         
@@ -66,6 +74,9 @@
 |  ``user_id``       |    string        |   not null                      |  
 |  ``product_id``    |    string        |                                 |
        
+
+
+
 
 
 **# cart list**
@@ -78,7 +89,7 @@
  
 
 
-**# category **
+**# category**
 
 | **column name**    |  data type       |    details                      |         
 |--------------------|------------------|---------------------------------|
