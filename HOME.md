@@ -1,4 +1,12 @@
 **Welcome to the Virtual Shop**
 
 
+* BACK END ROUTES
+* FRONT END ROUTES
+* MODEL ASSOCIATION
+* MVP LIST
+* SAMPLE STATE
+* SCHEMA
+
+
 
