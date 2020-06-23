@@ -3,16 +3,14 @@
 
  **API Endpoints**
 
-**Users**
+**`Users`**
 
 * GET /users/:user_id    #takes to the user's profile
 
 * POST /users            #make new user account 
 
 **Session**
-
  * POST /session                     #login the signed up user 
-
  *  DELETE /session                   #logout the user takes to the static page 
 
 **Products**
