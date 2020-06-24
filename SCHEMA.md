@@ -18,19 +18,19 @@
 
 **`product`**
 
-| **column name**    |  data type       |    details                      |         
-|--------------------|------------------|---------------------------------|
-|  ``id``            |    string        |   not null, primary key         |         
-|  ``name``          |    string        |   not null, indexed, unique     |                   
-|  ``detail``        |    string        |   not null, indexed             |         
-|  ``price``         |    float         |   not null, indexed, unique     |      
-|  ``cart_id``       |    string        |                                 |
-|  ``order_id``      |    string        |                                 |
-|`` image_url``      |    string        |  not null                       |
-|  ``store_id``      |    string        |  not null                       |
-|  ``category``      |    string        |  not null                       |
-|  ``rating``        |    integer       |                                 |
-|  ``comment``       |    string        |                                 |
+| **column name**    |  data type       |    details                               |         
+|--------------------|------------------|------------------------------------------|
+|  ``id``            |    string        |   not null, primary key                  |         
+|  ``name``          |    string        |   not null, indexed, unique              |                   
+|  ``detail``        |    string        |   not null, indexed                      |         
+|  ``price``         |    float         |   not null, indexed, unique, foreign_key |      
+|  ``cart_id``       |    string        |   unique, foreign_key                    |
+|  ``order_id``      |    string        |   unique, foreign_key                    |
+|`` image_url``      |    string        |   not null                               |
+|  ``store_id``      |    string        |   unique, foreign_key                    |
+|  ``category``      |    string        |   not null                               |
+|  ``rating``        |    integer       |                                          |
+|  ``comment``       |    string        |                                          |
 
 
 
@@ -42,8 +42,8 @@
 |--------------------|------------------|---------------------------------|
 |  ``id``            |    string        |   not null, primary key         |         
 |  ``body``          |    text          |   not null, indexed, unique     |                   
-| ``user_id``        |    string        |   not null                      |         
-| ``commentable_id`` |    string        |   not null                      |  
+| ``user_id``        |    string        |   not null, foreign_key         |         
+| ``commentable_id`` |    string        |   not null, foreign_key         |  
 | ``commentable_type`|    string        |   not null                      |      
 
 
@@ -55,9 +55,9 @@
 | **column name**    |  data type       |    details                      |         
 |--------------------|------------------|---------------------------------|
 |  ``id``            |    string        |   not null, primary key         |         
-|  ``rating``        |    number        |   not null                      |                   
-|  ``user_id``       |    string        |   not null                      |         
-|  ``rateable_id``   |    string        |   not null                      |     
+|  ``rating``        |    integer       |   not null                      |                   
+|  ``user_id``       |    string        |   not null, foreign_key         |         
+|  ``rateable_id``   |    string        |   not null, foreign_key         |     
 |  ``rateable_type`` |    string        |   not null                      |   
 
 
@@ -69,8 +69,8 @@
 | **column name**    |  data type       |    details                      |         
 |--------------------|------------------|---------------------------------|
 |  ``id``            |    string        |   not null, primary key         |                  
-|  ``user_id``       |    string        |   not null                      |  
-|  ``product_id``    |    string        |                                 |
+|  ``user_id``       |    string        |   not null, foreign_key         |  
+|  ``product_id``    |    string        |    foreign_key                  |
        
 
 
