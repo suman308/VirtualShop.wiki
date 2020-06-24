@@ -1,9 +1,9 @@
 **Welcome to the Virtual Shop**
 
-* [BACK END ROUTES](#anchors-in-markdown)
-* [FRONT END ROUTES](#anchors-in-markdown)
-* [MODEL ASSOCIATION](#anchors-in-markdown)
-* [MVP LIST](#anchors-in-markdown)
-* [SAMPLE STATE](#anchors-in-markdown)
-* [SCHEMA](#anchors-in-markdown)
+* [BACK END ROUTES](#BACK END ROUTES-in-markdown)
+* [FRONT END ROUTES](#FRONT END ROUTES-in-markdown)
+* [MODEL ASSOCIATION](#MODEL ASSOCIATION-in-markdown)
+* [MVP LIST](#MVP LIST-in-markdown)
+* [SAMPLE STATE](#SAMPLE STATE-in-markdown)
+* [SCHEMA](#SCHEMA-in-markdown)
 
