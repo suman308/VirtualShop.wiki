@@ -11,9 +11,7 @@
 |``session_token``   |    string        |   not null                      |
 |``mailing_address`` |    string        |   not null                      |
 |``phone_num``       |    number        |                                 |
-|``cart_id``         |    number        |                                 |
-|``order_id``        |    number        |                                 |
-|``store_id``        |    number        |                                 |
+
 
 
 
