@@ -94,6 +94,15 @@
 |  ``id``            |    string        |   not null, primary key         |                  
 |  ``category``      |    string        |   not null                      |   
 |  ``product_id``    |    string        |    not null                     |
+
+
+**`store`**
+| **column name**    |  data type       |    details                      |         
+|--------------------|------------------|---------------------------------|
+|  ``id``            |    string        |   not null, primary key         |                  
+|  ``category``      |    string        |   not null                      |   
+|  ``product_id``    |    string        |    not null                     |
+               
                
  
 
