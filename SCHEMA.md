@@ -29,8 +29,6 @@
 |`` image_url``      |    string        |   not null                               |
 |  ``store_id``      |    string        |   unique, foreign_key                    |
 |  ``category``      |    string        |   not null                               |
-|  ``rating``        |    integer       |                                          |
-|  ``comment``       |    string        |                                          |
 
 
 
@@ -100,8 +98,9 @@
 | **column name**    |  data type       |    details                      |         
 |--------------------|------------------|---------------------------------|
 |  ``id``            |    string        |   not null, primary key         |                  
-|  ``category``      |    string        |   not null                      |   
-|  ``product_id``    |    string        |    not null                     |
+|  ``name``          |    string        |   not null                      |   
+|  ``owner_id``      |    string        |    not null                     |
+
                
                
  
